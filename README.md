@@ -1,175 +1,33 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="820" alt="Adem Çiçek"></picture>
 
-<!-- Hero Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Adem%20Çiçek&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=fff" />
+I make [Kolay](https://github.com/ademcck/kolaylang), a programming language, [Kanat](https://github.com/ademcck/kanat), its web framework, and [Konva](https://konva.app), an AI IDE.
 
-<!-- Typing Animation with Modern Styling -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=false&repeat=true&width=650&height=80&lines=Full+Stack+Developer+%F0%9F%9A%80;AI-Powered+Solutions+Architect+%F0%9F%A4%96;Building+the+Future+with+Konva.app+%E2%9C%A8" alt="Typing SVG" />
-
-<!-- Social Proof Badges -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=ademcck&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-  <a href="https://github.com/ademcck?tab=followers">
-    <img src="https://img.shields.io/github/followers/ademcck?label=Followers&style=for-the-badge&color=00D9FF&labelColor=020617" alt="GitHub Followers" />
-  </a>
-  <a href="https://github.com/ademcck">
-    <img src="https://img.shields.io/github/stars/ademcck?label=Stars&style=for-the-badge&color=00D9FF&labelColor=020617" alt="GitHub Stars" />
-  </a>
+<a href="https://github.com/ademcck/kolaylang"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kolay-dark.svg"><img src="assets/kolay-light.svg" width="270" alt="Kolay: A programming language that is short, fast and hard to break."></picture></a>
+<a href="https://github.com/ademcck/kanat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kanat-dark.svg"><img src="assets/kanat-light.svg" width="270" alt="Kanat: A web framework for Kolay, with no build step."></picture></a>
+<a href="https://konva.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/konva-dark.svg"><img src="assets/konva-light.svg" width="270" alt="Konva: A self-healing AI IDE, from prompt to production."></picture></a>
 </p>
 
-</div>
+### A taste of Kolay
 
-<br/>
+*Kolay* means "easy" in Turkish. It has no null, no garbage collector and no forgotten errors.
 
-<!-- About Section with Modern Card Design -->
-<div align="center">
-  
-## 👨‍💻 About Me
+<p>
+<a href="https://kolaylang.com/learn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg"><img src="assets/code-light.svg" width="500" alt="Kolay code that prints the average grade of two students"></picture></a>
+<a href="https://github.com/ademcck/kolaylang#speed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/speed-dark.svg"><img src="assets/speed-light.svg" width="314" alt="Loops and math, time to finish: Rust 147 ms, Go 224 ms, Kolay 263 ms, JavaScript 1.25 s, Python 7.02 s"></picture></a>
+</p>
 
-</div>
+Try it on Windows, or [get it for Linux and macOS](https://github.com/ademcck/kolaylang#install):
 
-```typescript
-const developer = {
-  name: "Adem Çiçek",
-  title: "Full Stack Developer & Founder",
-  company: "Konva.app",
-  location: "🌍 Building Globally",
-  languages: ["Turkish (Native)", "English (Fluent)"],
-  
-  techStack: {
-    languages: ["Python", "JavaScript", "TypeScript", "Kotlin"],
-    frontend: ["React", "Next.js", "SvelteKit", "React Native"],
-    backend: ["Django", "DRF", "Node.js", "FastAPI"],
-    databases: ["PostgreSQL", "MongoDB", "MySQL", "Redis"],
-    devOps: ["Docker", "GitHub Actions", "AWS", "Vercel"],
-    security: ["Kali Linux", "Wireshark", "Metasploit", "OWASP"],
-  },
-  
-  currentFocus: "Building AI-powered no-code platform at Konva.app",
-  philosophy: "cd /world && npm install brain --force",
-  openTo: ["Partnership Opportunities", "Investment Inquiries", "Tech Collaboration"],
-};
-
-console.log(developer.message); // "Let's build something amazing together! 🚀"
+```powershell
+irm https://kolaylang.com/install.ps1 | iex
 ```
 
-<br/>
-
-<!-- Featured Project Section -->
-<div align="center">
-
-## 🎯 Featured Project
-
-<table>
-<tr>
-<td width="50%">
-
-### 🚀 [Konva.app](https://konva.app)
-
-**AI-Powered No-Code Platform**
-
-Transform ideas into production-ready applications with AI-driven wireframing and multi-page app generation.
-
-<p align="center">
-  <a href="https://www.producthunt.com/posts/konva-ai">
-    <img src="https://img.shields.io/badge/Product%20Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white" alt="Product Hunt" />
-  </a>
-  <a href="https://www.crunchbase.com/organization/konva-2490">
-    <img src="https://img.shields.io/badge/Crunchbase-0288D1?style=for-the-badge&logo=crunchbase&logoColor=white" alt="Crunchbase" />
-  </a>
-  <a href="https://www.linkedin.com/company/konvaapp">
-    <img src="https://img.shields.io/badge/Company-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
-</td>
-<td width="50%">
-
-### 🎨 Key Features
-
-```yaml
-innovation:
-  - AI-driven wireframe generation
-  - Multi-page application builder
-  - Production-ready code export
-  - Real-time collaboration
-  - Enterprise-grade security
-
-technology:
-  - Next.js & React ecosystem
-  - Python & Django backend
-  - Advanced AI/ML models
-  - Cloud-native architecture
-```
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-<!-- Tech Stack Section with Modern Grid -->
-<div align="center">
-
-## 🛠️ Technology Arsenal
-
-### Core Technologies
+### What I work with
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-a-dark.svg"><img src="assets/stack-a-light.svg" width="408" alt="Rust, Python, TypeScript, Kotlin, React, Next.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-b-dark.svg"><img src="assets/stack-b-light.svg" width="408" alt="Svelte, Django, FastAPI, Node.js, PostgreSQL, Docker"></picture>
 </p>
 
-### Frontend Development
-
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="SvelteKit" />
-  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-### Backend & Databases
-
-<p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" alt="DRF" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-</p>
-
-### DevOps & Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-</p>
-
-### Security & Testing
-
-<p>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" />
-</p>
-
-</div>
-
-<br/>
-
-<!-- GitHub Stats Section -->
-<div align="center">
-
+[kolaylang.com](https://kolaylang.com) · [konva.app](https://konva.app) · [X](https://x.com/konvaapp) · [LinkedIn](https://www.linkedin.com/company/konvapp/)
